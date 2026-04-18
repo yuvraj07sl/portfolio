@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yuvraj | B.Tech Student</title>
+    <!-- Modern Typography: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Three.js Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Glassmorphism Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Y.</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact" class="btn-primary-outline">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero fade-in-section">
+        <div class="hero-content">
+            <h3 class="hero-greeting">Hi, my name is</h3>
+            <h1 class="hero-name">Yuvraj.</h1>
+            <h1 class="hero-subtitle">I build things for the web.</h1>
+            <p class="hero-description">
+                I am a B.Tech student studying at AKTU University, and I'm passionate about building exceptional, high-quality digital experiences.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn-primary">Check out my work</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about fade-in-section">
+        <div class="section-heading">
+            <h2>About Me</h2>
+            <div class="line"></div>
+        </div>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Hello! My name is Yuvraj and I am pursuing my B.Tech degree at AKTU University. I enjoy creating things that live on the internet, and my interest in web development grows every single day as I continue to learn and build new projects!</p>
+                <p>Fast-forward to today, and I've had the privilege of working at an advertising agency, a start-up, a huge corporation, and a student-led design studio. My main focus these days is building accessible, inclusive products and digital experiences.</p>
+            </div>
+            <div class="about-image-wrapper">
+                <div class="about-image">
+                    <!-- Profile Image -->
+                    <img src="ph1.jpg" alt="Yuvraj Profile Picture">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills fade-in-section">
+        <div class="section-heading">
+            <h2>My Skills</h2>
+            <div class="line"></div>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Frontend</h3>
+                <ul>
+                    <li>HTML / CSS</li>
+                    <li>JavaScript (ES6+)</li>
+                    <li>React & Redux</li>
+                    <li>Tailwind CSS</li>
+                </ul>
+            </div>
+            <div class="skill-card">
+                <h3>Backend</h3>
+                <ul>
+                    <li>Node.js</li>
+                    <li>Express</li>
+                    <li>Python / Django</li>
+                    <li>PostgreSQL</li>
+                </ul>
+            </div>
+            <div class="skill-card">
+                <h3>Tools</h3>
+                <ul>
+                    <li>Git & GitHub</li>
+                    <li>Docker</li>
+                    <li>Figma</li>
+                    <li>AWS</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects fade-in-section">
+        <div class="section-heading">
+            <h2>Some Things I've Built</h2>
+            <div class="line"></div>
+        </div>
+        
+        <div class="project-list">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Project 1">
+                </div>
+                <div class="project-info">
+                    <p class="project-overline">Featured Project</p>
+                    <h3 class="project-title">E-Commerce Platform</h3>
+                    <div class="project-description">
+                        <p>A beautifully designed, full-stack e-commerce experience integrating Stripe payments, headless CMS for product management, and an animated frontend.</p>
+                    </div>
+                    <ul class="project-tech-list">
+                        <li>React</li>
+                        <li>Node.js</li>
+                        <li>Stripe</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="#">GitHub</a>
+                        <a href="#">Live Demo</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card reverse">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Project 2">
+                </div>
+                <div class="project-info">
+                    <p class="project-overline">Featured Project</p>
+                    <h3 class="project-title">Task Management App</h3>
+                    <div class="project-description">
+                        <p>A drag-and-drop kanban board that lets users organize tasks, set deadlines, and collaborate in real-time. Features dark mode and keyboard shortcuts.</p>
+                    </div>
+                    <ul class="project-tech-list">
+                        <li>Vue.js</li>
+                        <li>Firebase</li>
+                        <li>Tailwind</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="#">GitHub</a>
+                        <a href="#">Live Demo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact fade-in-section">
+        <p class="contact-overline">What's Next?</p>
+        <h2 class="contact-title">Get In Touch</h2>
+        <p class="contact-desc">
+            I'm currently looking for new opportunities, and my inbox is always open. Whether you have a question or just want to say hi, I'll try my best to get back to you!
+        </p>
+        <a href="mailto:hello@example.com" class="btn-primary btn-large">Say Hello</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Built with ❤️ by Yuvraj</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
